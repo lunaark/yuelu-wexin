@@ -1,0 +1,93 @@
+<!-- 公众号文章结尾引导动画 - 直接复制 <svg> 标签嵌入文章末尾 -->
+<!-- 使用 SMIL 动画（微信公众号支持），不依赖 CSS keyframes -->
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" width="600" style="max-width:100%;">
+
+  <rect width="600" height="250" rx="16" fill="#f4efe6"/>
+  <rect x="4" y="4" width="592" height="242" rx="14" fill="none" stroke="#8a9a88" stroke-width="2" stroke-dasharray="8,4" opacity="0.5"/>
+
+  <polygon points="60,48 63,56 72,56 65,61 67,70 60,65 53,70 55,61 48,56 57,56" fill="#c27840">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.5s" repeatCount="indefinite"/>
+  </polygon>
+
+  <polygon points="540,55 542,60 548,60 544,63 545,68 540,65 535,68 536,63 532,60 538,60" fill="#b8623a">
+    <animate attributeName="opacity" values="0.5;0.2;0.5" dur="3s" repeatCount="indefinite"/>
+  </polygon>
+
+  <polygon points="300,35 302,40 308,40 304,43 305,48 300,45 295,48 296,43 292,40 298,40" fill="#c27840">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="2s" begin="1s" repeatCount="indefinite"/>
+  </polygon>
+
+  <g>
+    <path d="M115,100 C115,90 103,82 95,90 C87,82 75,90 75,100 C75,115 95,130 95,130 C95,130 115,115 115,100 Z" fill="#b8623a" opacity="0.9">
+      <animateTransform attributeName="transform" type="scale"
+        values="1;1.1;1;1.06;1" dur="1.8s"
+        repeatCount="indefinite"
+        additive="sum"
+        calcMode="spline"
+        keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"
+        keyTimes="0;0.15;0.3;0.45;1"/>
+    </path>
+
+    <circle cx="120" cy="90" r="3" fill="#c27840" opacity="0.5">
+      <animate attributeName="cy" values="90;86;90" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="70" cy="87" r="2.5" fill="#c27840" opacity="0.4">
+      <animate attributeName="cy" values="87;83;87" dur="3.5s" begin="0.3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="3.5s" begin="0.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="110" cy="78" r="2" fill="#b8623a" opacity="0.3">
+      <animate attributeName="cy" values="78;75;78" dur="2.8s" begin="0.7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="2.8s" begin="0.7s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <text x="95" y="158" text-anchor="middle" font-size="14" fill="#3e3830" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="500">点个赞</text>
+
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate"
+        values="0 300 78;5 300 78;-4 300 78;2 300 78;-1 300 78;0 300 78;0 300 78"
+        dur="1.2s" repeatCount="indefinite"
+        calcMode="spline"
+        keyTimes="0;0.1;0.25;0.35;0.45;0.55;1"
+        keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"/>
+      <circle cx="300" cy="78" r="4" fill="none" stroke="#8a9a88" stroke-width="2.5"/>
+      <path d="M286,84 L282,118 L318,118 L314,84 Z" fill="#8a9a88" opacity="0.85"/>
+      <rect x="278" y="116" width="44" height="6" rx="3" fill="#8a9a88" opacity="0.85"/>
+      <circle cx="300" cy="128" r="5" fill="#8a9a88" opacity="0.85"/>
+      <ellipse cx="294" cy="100" rx="3" ry="10" fill="#f4efe6" opacity="0.25"/>
+      <rect x="296" y="97" width="8" height="2.5" rx="1" fill="#f4efe6"/>
+      <rect x="299" y="93" width="2.5" height="10" rx="1" fill="#f4efe6"/>
+    </g>
+  </g>
+  <text x="300" y="158" text-anchor="middle" font-size="14" fill="#3e3830" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="500">点关注</text>
+
+  <g>
+    <rect x="465" y="82" width="70" height="45" rx="12" fill="#c27840" opacity="0.2">
+      <animate attributeName="y" values="82;80;82" dur="4s" begin="0.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="468" y="85" width="64" height="39" rx="10" fill="none" stroke="#c27840" stroke-width="1.5" opacity="0.6">
+      <animate attributeName="y" values="85;83;85" dur="4s" begin="0.5s" repeatCount="indefinite"/>
+    </rect>
+    <polygon points="480,127 487,138 494,127" fill="#c27840" opacity="0.2">
+      <animate attributeName="points" values="480,127 487,138 494,127;480,125 487,136 494,125;480,127 487,138 494,127" dur="4s" begin="0.5s" repeatCount="indefinite"/>
+    </polygon>
+    <circle cx="488" cy="104" r="4" fill="#b8623a">
+      <animate attributeName="cy" values="104;102;104" dur="4s" begin="0.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="500" cy="104" r="4" fill="#b8623a">
+      <animate attributeName="cy" values="104;102;104" dur="4s" begin="0.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.4s" begin="0.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="512" cy="104" r="4" fill="#b8623a">
+      <animate attributeName="cy" values="104;102;104" dur="4s" begin="0.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.4s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <text x="500" y="158" text-anchor="middle" font-size="14" fill="#3e3830" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="500">说两句</text>
+
+  <text x="300" y="200" text-anchor="middle" font-size="13" fill="#6a5a48" font-family="PingFang SC, Microsoft YaHei, sans-serif">你的每一次互动，都是我继续写下去的动力</text>
+  <text x="300" y="225" text-anchor="middle" font-size="11" fill="#8a9a88" font-family="PingFang SC, Microsoft YaHei, sans-serif">— 月鹿造物 —</text>
+</svg>
